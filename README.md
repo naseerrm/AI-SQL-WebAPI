@@ -45,6 +45,15 @@ Swagger testing enabled
 
 ASP.NET Core Web API
 
+
+✅ Use .NET User Secrets (Local Development)
+
+Run:
+
+dotnet user-secrets init
+dotnet user-secrets set "AzureOpenAI:ApiKey" "your-key"
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "your-connection"
+
 Azure OpenAI
 
 SQL Server
