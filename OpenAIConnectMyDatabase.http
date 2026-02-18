@@ -1,0 +1,6 @@
+@OpenAIConnectMyDatabase_HostAddress = http://localhost:5258
+
+GET {{OpenAIConnectMyDatabase_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
